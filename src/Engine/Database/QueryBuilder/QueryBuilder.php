@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Engine\Database\QueryBuilder;
+namespace F16inkin\ORB\Engine\Database\QueryBuilder;
 
 /**
  * Максимально быстрый для постройки конструктор запросов

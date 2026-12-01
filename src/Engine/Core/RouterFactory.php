@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Engine\Core;
+namespace F16inkin\ORB\Engine\Core;
 
 use Engine\Router\LeagueRouterDecorator;
 use League\Route\Strategy\ApplicationStrategy;

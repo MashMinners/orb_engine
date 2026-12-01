@@ -1,6 +1,6 @@
 <?php
 
-namespace Engine\Encryption;
+namespace F16inkin\ORB\Engine\Encryption;
 
 class Sodium
 {

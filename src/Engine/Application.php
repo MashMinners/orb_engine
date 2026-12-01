@@ -1,8 +1,10 @@
 <?php
 
-namespace Engine;
+declare(strict_types=1);
 
-use Engine\Router\IRouter;
+namespace F16inkin\ORB\Engine;
+
+use F16inkin\ORB\Engine\Router\IRouter;
 use League\Route\Route;
 use Psr\Container\ContainerInterface;
 use Psr\Http\Message\ServerRequestInterface;

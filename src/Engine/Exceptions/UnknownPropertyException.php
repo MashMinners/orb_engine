@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Engine\Exceptions;
+namespace F16inkin\ORB\Engine\Exceptions;
 
 use Throwable;
 

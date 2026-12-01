@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Engine\Database;
+namespace F16inkin\ORB\Engine\Database;
 
 use PDO;
 

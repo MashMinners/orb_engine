@@ -1,6 +1,6 @@
 <?php
 
-namespace Engine\Database;
+namespace F16inkin\ORB\Engine\Database;
 
 interface IConnector
 {

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Engine\DTO;
+namespace F16inkin\ORB\Engine\DTO;
 
 class StructuredResponse implements \JsonSerializable
 {

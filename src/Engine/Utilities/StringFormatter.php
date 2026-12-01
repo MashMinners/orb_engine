@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Engine\Utilities;
+namespace F16inkin\ORB\Engine\Utilities;
 
 class StringFormatter
 {
