@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace F16inkin\ORB\Engine\DTO;
 
-use Engine\Utilities\StringFormatter;
+use F16inkin\ORB\Engine\Utilities\StringFormatter;
 
 class BaseDTO
 {
