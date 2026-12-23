@@ -6,11 +6,12 @@ namespace F16inkin\ORB\Engine\Utilities;
 
 class DateConverter
 {
-    public static function dateConvertFromUsFormat(string $date) : string{
-        if ($date !== '' AND !$date !== null){
-            return date('d.m.Y', strtotime($date));
+    public static function dateConvertFromUsFormat(string $date) : string {
+        $timestamp = strtotime($date);
+        if ($timestamp === false) {
+            return '';
         }
-        return '';
+        return date('d.m.Y', $timestamp);
     }
 
 }
