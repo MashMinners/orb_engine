@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace F16inkin\ORB\Engine;
 
 use F16inkin\ORB\Engine\Router\IRouter;
+use League\Route\Middleware\MiddlewareAwareInterface;
 use League\Route\Route;
 use Psr\Container\ContainerInterface;
 use Psr\Http\Message\ServerRequestInterface;
@@ -91,7 +92,7 @@ class Application
      * @param string $middleware
      * @return \League\Route\Middleware\MiddlewareAwareInterface
      */
-    private function lazyMiddleware(string $middleware) {
+    private function lazyMiddleware(string $middleware) : MiddlewareAwareInterface {
        return $this->router->lazyMiddleware($middleware);
     }
 
@@ -99,7 +100,7 @@ class Application
      * @param array $middlewares
      * @return \League\Route\Middleware\MiddlewareAwareInterface
      */
-    private function lazyMiddlewares(array $middlewares) {
+    private function lazyMiddlewares(array $middlewares) : MiddlewareAwareInterface {
         return $this->router->lazyMiddlewares($middlewares);
     }
 
@@ -109,7 +110,7 @@ class Application
      * @throws \Psr\Container\ContainerExceptionInterface
      * @throws \Psr\Container\NotFoundExceptionInterface
      */
-    public function run(ServerRequestInterface $request){
+    public function run(ServerRequestInterface $request) : void {
         $response = $this->router->dispatch($request);
         $emitter = $this->container->get('Emitter');
         $emitter->emit($response);

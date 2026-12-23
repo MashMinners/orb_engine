@@ -10,7 +10,7 @@ use Psr\Container\ContainerInterface;
 
 class ApplicationFactory
 {
-    public static function create(ContainerInterface $container, IRouter $router){
+    public static function create(ContainerInterface $container, IRouter $router) : Application {
         return new Application($container, $router);
     }
 

@@ -6,7 +6,7 @@ namespace F16inkin\ORB\Engine\Encryption;
 
 class Keygen
 {
-    public static function generate($keyPath = 'configs/key'){
+    public static function generate($keyPath = 'configs/key') : string {
         $key = sodium_crypto_secretbox_keygen();
         $keyForStorage = sodium_bin2hex($key);
         file_put_contents($keyPath, $keyForStorage);

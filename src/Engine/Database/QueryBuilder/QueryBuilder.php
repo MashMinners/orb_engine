@@ -28,7 +28,7 @@ class QueryBuilder
         $this->query .= ' LIMIT '.$limit;
     }
 
-    public function addKey(string $key, string|int|null $value) {
+    public function addKey(string $key, string|int|null $value) : void {
         $this->keys[$key] = $value;
     }
 

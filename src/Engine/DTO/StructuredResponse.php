@@ -10,14 +10,14 @@ class StructuredResponse implements \JsonSerializable
 
     }
 
-    public function __get($name){
+    public function __get($name): mixed {
         return $this->$name;
     }
-    public function __set($name, $value){
+    public function __set($name, $value): void {
         $this->$name = $value;
     }
 
-    public function setBody($key, $value){
+    public function setBody($key, $value): void {
         $this->body[$key] = $value;
     }
 
