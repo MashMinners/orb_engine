@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace F16inkin\ORB\Engine\Core;
 
 use F16inkin\ORB\Engine\Application;
